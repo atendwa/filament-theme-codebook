@@ -9,3 +9,16 @@ All notable changes to `atendwa/filament-theme-codebook` are documented here, in
 - The Codebook theme for Filament 5, in light and dark mode, with its login page, charts and optional error pages.
 - An Appearance page for the accent colour and the fonts of everyone, whose place and access the panel decides.
 - In local development, a way to switch between installed themes.
+
+### Changed
+
+- Cards, columns and the spaces between them follow the squares of the page.
+- A line stands between the side menu and the page, as under the header.
+- Fields, editors, search boxes and buttons have the light line of a card.
+- Charts mark the last point of a line and show fewer dates.
+- The side menu has more room and paler icons.
+
+### Fixed
+
+- The top and bottom of a window follow its round corners.
+- The horizontal scroll bar of a table stays within the card.
