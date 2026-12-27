@@ -13,6 +13,7 @@ All notable changes to `atendwa/filament-theme-codebook` are documented here, in
 
 ### Changed
 
+- Icons beside words are paler than the words, code is as large as the text around it, and pointing at a row or an entry gives a lighter colour.
 - Cards, columns and the spaces between them follow the squares of the page.
 - A line stands between the side menu and the page, as under the header.
 - Fields, editors, search boxes and buttons have the light line of a card.
@@ -22,6 +23,7 @@ All notable changes to `atendwa/filament-theme-codebook` are documented here, in
 
 ### Fixed
 
+- The last row of a table keeps its corners in Firefox.
 - An empty table keeps the ends of its head in Firefox.
 - The lines of the squares have one thickness at every zoom, fall on the borders beside them, and stop short of a card.
 - Widgets beside each other have the same height.
