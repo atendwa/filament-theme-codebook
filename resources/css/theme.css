@@ -44,7 +44,7 @@
     --sk-radius-badge: 7px;
     --sk-page: oklch(0.982 0.006 var(--h-gray));
     --sk-tint: oklch(0.972 0.009 var(--h-gray));
-    --sk-hover: oklch(0.965 0.013 var(--h-gray));
+    --sk-hover: oklch(0.975 0.009 var(--h-gray));
     --sk-line: oklch(0.915 0.014 var(--h-gray));
     --sk-line-strong: oklch(0.655 0.03 var(--h-gray));
     --sk-active: oklch(0.95 0.03 var(--h-gray));
@@ -54,7 +54,7 @@
     --sk-selection: oklch(0.93 0.1 98);
     --sk-head: var(--sk-tint);
     --sk-stripe: transparent;
-    --sk-row-hover: oklch(0.978 0.009 var(--h-gray));
+    --sk-row-hover: oklch(0.988 0.005 var(--h-gray));
     --sk-button-line: inset 0 0 0 1px var(--sk-line), 0 1px 2px oklch(0.3 0.06 var(--h-gray) / 0.06);
     --sk-card: var(--sk-card-flat);
     --sk-card-flat:
@@ -78,7 +78,7 @@
     --sk-grid: oklch(0.8 0.1 var(--h-gray) / 0.05);
     --sk-selection: oklch(0.42 0.07 92);
     --sk-selection-ink: var(--sk-ink);
-    --sk-row-hover: oklch(0.25 0.021 var(--h-gray));
+    --sk-row-hover: oklch(0.242 0.02 var(--h-gray));
     --sk-button: oklch(0.275 0.023 var(--h-gray));
     --sk-button-line: inset 0 0 0 1px var(--sk-line);
     --sk-card-flat: inset 0 0 0 1px oklch(0.8 0.05 var(--h-gray) / 0.06), 0 12px 28px -18px rgb(0 0 0 / 0.6);
