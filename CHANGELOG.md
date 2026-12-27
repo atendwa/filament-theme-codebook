@@ -13,8 +13,9 @@ All notable changes to `atendwa/filament-theme-codebook` are documented here, in
 
 ### Changed
 
+- A heading and its description have a little more room between them.
 - Descriptions stay within a readable width and break into even lines, and meters are thinner.
-- Numbers stand in the middle of their cells.
+- Numbers stand halfway up their cells.
 - Icons beside words are paler than the words, code is as large as the text around it, and pointing at a row or an entry gives a lighter colour.
 - Cards, columns and the spaces between them follow the squares of the page.
 - A line stands between the side menu and the page, as under the header.

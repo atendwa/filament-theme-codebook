@@ -325,7 +325,6 @@
 .fi-wi-stats-overview .fi-wi-stats-overview-stat {
     display: grid;
     align-content: center;
-    text-align: center;
     height: 100%;
     min-height: round(up, 8.5rem, var(--sq));
     padding: 1.25rem 1.5rem;
@@ -343,9 +342,6 @@
 }
 .fi-wi-stats-overview-stat-content {
     row-gap: 0.25rem;
-}
-.fi-wi-stats-overview :is(.fi-wi-stats-overview-stat-label-ctn, .fi-wi-stats-overview-stat-description) {
-    justify-content: center;
 }
 .fi-wi-stats-overview a.fi-wi-stats-overview-stat:hover {
     background-color: var(--sk-row-hover);
