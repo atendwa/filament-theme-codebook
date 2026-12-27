@@ -325,15 +325,6 @@
 .fi-wi-stats-overview a.fi-wi-stats-overview-stat:hover {
     background-color: var(--sk-row-hover);
 }
-.fi-main a.bg-white.ring-1.shadow-sm:hover {
-    transform: translateY(-1px);
-    box-shadow:
-        0 0 0 1px oklch(0.5 0.15 var(--h-gray) / 0.22),
-        0 14px 30px -14px oklch(0.3 0.1 var(--h-gray) / 0.28);
-}
-.fi-main a.bg-white.ring-1.shadow-sm:hover svg {
-    color: var(--sk-accent);
-}
 
 .fi-tabs:not(.fi-contained) {
     width: fit-content;
