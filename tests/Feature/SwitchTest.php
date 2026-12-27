@@ -2,8 +2,8 @@
 
 declare(strict_types=1);
 
-use Atendwa\CodebookTheme\Pages\AppearancePage;
 use Atendwa\CodebookTheme\CodebookThemePlugin;
+use Atendwa\CodebookTheme\Pages\AppearancePage;
 use Atendwa\CodebookTheme\Tests\Fixtures\OtherTheme;
 use Livewire\Livewire;
 
