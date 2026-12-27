@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
+use Atendwa\CodebookTheme\CodebookThemePlugin;
 use Atendwa\CodebookTheme\Font;
 use Atendwa\CodebookTheme\Look;
 use Atendwa\CodebookTheme\Pages\AppearancePage;
-use Atendwa\CodebookTheme\CodebookThemePlugin;
 use Atendwa\CodebookTheme\Tests\Fixtures\SettingsCluster;
 use Atendwa\CodebookTheme\Tests\Fixtures\User;
 use Filament\Actions\Testing\TestAction;
