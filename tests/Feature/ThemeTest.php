@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-use Atendwa\CodebookTheme\CodebookThemePlugin;
 use Atendwa\CodebookTheme\Font;
 use Atendwa\CodebookTheme\Look;
+use Atendwa\CodebookTheme\CodebookThemePlugin;
 use Illuminate\Support\Facades\Schema;
 
 it('dresses the login page and the pages behind it', function (): void {

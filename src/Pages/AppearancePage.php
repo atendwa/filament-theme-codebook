@@ -5,9 +5,9 @@ declare(strict_types=1);
 namespace Atendwa\CodebookTheme\Pages;
 
 use Atendwa\CodebookTheme\Accent;
-use Atendwa\CodebookTheme\CodebookThemePlugin;
 use Atendwa\CodebookTheme\Font;
 use Atendwa\CodebookTheme\Look;
+use Atendwa\CodebookTheme\CodebookThemePlugin;
 use Atendwa\CodebookTheme\Themes;
 use BackedEnum;
 use Filament\Actions\Action;

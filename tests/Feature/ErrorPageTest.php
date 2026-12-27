@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-use Atendwa\CodebookTheme\CodebookThemePlugin;
 use Atendwa\CodebookTheme\ErrorPage;
 use Atendwa\CodebookTheme\Look;
+use Atendwa\CodebookTheme\CodebookThemePlugin;
 use Atendwa\CodebookTheme\Tests\Fixtures\OtherTheme;
 use Filament\Contracts\Plugin;
 use Filament\Panel;
