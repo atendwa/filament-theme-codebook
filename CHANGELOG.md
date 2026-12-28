@@ -13,6 +13,7 @@ All notable changes to `atendwa/filament-theme-codebook` are documented here, in
 
 ### Changed
 
+- The login page is one card in the middle, without the picture beside it. The error pages keep theirs.
 - A heading and its description have a little more room between them.
 - Descriptions stay within a readable width and break into even lines, and meters are thinner.
 - Numbers stand halfway up their cells.
