@@ -5,10 +5,13 @@ declare(strict_types=1);
 use Atendwa\CodebookTheme\CodebookThemePlugin;
 use Atendwa\CodebookTheme\Font;
 use Atendwa\CodebookTheme\Look;
+use Atendwa\CodebookTheme\Theme;
 use Illuminate\Support\Facades\Schema;
 
 it('dresses the login page and the pages behind it', function (): void {
-    $this->get('/office/login')->assertOk()->assertSee('codebook.css')->assertSee('codebook.js')->assertSee('sk-scene');
+    $login = $this->get('/office/login')->assertOk()->assertSee('codebook.css')->assertSee('codebook.js');
+
+    expect(str_contains((string) $login->getContent(), 'sk-scene'))->toBe(Theme::PICTURE_ON_LOGIN);
 
     $this->signIn();
 
