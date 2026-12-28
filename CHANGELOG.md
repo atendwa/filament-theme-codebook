@@ -27,6 +27,7 @@ All notable changes to `atendwa/filament-theme-codebook` are documented here, in
 
 ### Fixed
 
+- Screen readers count the groups of the menu as part of it.
 - The last row of a table keeps its corners in Firefox.
 - An empty table keeps the ends of its head in Firefox.
 - The lines of the squares have one thickness at every zoom, fall on the borders beside them, and stop short of a card.
