@@ -327,6 +327,7 @@
     align-content: center;
     height: 100%;
     min-height: round(up, 8.5rem, var(--sq));
+    --sk-stat-y: 1.25rem;
     padding: 1.25rem 1.5rem;
     background: none;
     border-radius: 0;
