@@ -44,7 +44,7 @@
     --sk-radius-badge: 7px;
     --sk-page: oklch(0.982 0.006 var(--h-gray));
     --sk-tint: oklch(0.972 0.009 var(--h-gray));
-    --sk-hover: oklch(0.965 0.013 var(--h-gray));
+    --sk-hover: oklch(0.975 0.009 var(--h-gray));
     --sk-line: oklch(0.915 0.014 var(--h-gray));
     --sk-line-strong: oklch(0.655 0.03 var(--h-gray));
     --sk-active: oklch(0.95 0.03 var(--h-gray));
@@ -54,16 +54,16 @@
     --sk-selection: oklch(0.93 0.1 98);
     --sk-head: var(--sk-tint);
     --sk-stripe: transparent;
-    --sk-row-hover: oklch(0.978 0.009 var(--h-gray));
-    --sk-control: inset 0 0 0 1px oklch(0.66 0.03 var(--h-gray));
-    --sk-button-line: inset 0 0 0 1px oklch(0.86 0.018 var(--h-gray)), 0 1px 2px oklch(0.3 0.06 var(--h-gray) / 0.06);
-    --sk-card:
+    --sk-row-hover: oklch(0.988 0.005 var(--h-gray));
+    --sk-button-line: inset 0 0 0 1px var(--sk-line), 0 1px 2px oklch(0.3 0.06 var(--h-gray) / 0.06);
+    --sk-card: var(--sk-card-flat);
+    --sk-card-flat:
         0 0 0 1px oklch(0.4 0.06 var(--h-gray) / 0.05), 0 1px 2px oklch(0.3 0.06 var(--h-gray) / 0.05),
         0 12px 28px -16px oklch(0.3 0.08 var(--h-gray) / 0.18);
     --sk-bar: var(--sk-page);
     --sk-bar-line: var(--sk-line);
     --sk-side: transparent;
-    --sk-side-line: transparent;
+    --sk-side-line: var(--sk-line);
 }
 :root.fi.dark {
     --sk-page: oklch(0.185 0.016 var(--h-gray));
@@ -78,44 +78,101 @@
     --sk-grid: oklch(0.8 0.1 var(--h-gray) / 0.05);
     --sk-selection: oklch(0.42 0.07 92);
     --sk-selection-ink: var(--sk-ink);
-    --sk-row-hover: oklch(0.25 0.021 var(--h-gray));
-    --sk-control: inset 0 0 0 1px oklch(0.55 0.03 var(--h-gray));
+    --sk-row-hover: oklch(0.242 0.02 var(--h-gray));
     --sk-button: oklch(0.275 0.023 var(--h-gray));
-    --sk-button-line: inset 0 0 0 1px oklch(0.37 0.028 var(--h-gray));
-    --sk-card: inset 0 0 0 1px oklch(0.8 0.05 var(--h-gray) / 0.06), 0 12px 28px -18px rgb(0 0 0 / 0.6);
+    --sk-button-line: inset 0 0 0 1px var(--sk-line);
+    --sk-card-flat: inset 0 0 0 1px oklch(0.8 0.05 var(--h-gray) / 0.06), 0 12px 28px -18px rgb(0 0 0 / 0.6);
 }
 
 .fi-body {
     position: relative;
     z-index: 0;
-    --sq: 1.75rem;
+    --sq-line: var(--sk-hair, 1px);
+    --sq-side: 1rem;
+    --sq-out: 1rem;
+    --sq-fit: 11;
+    --sq-n: min(var(--sq-fit), var(--sq-most, 999));
+    --sq: round(
+        calc((min(100vw - var(--sq-out), var(--sq-max, 100vw)) - 2 * var(--sq-side)) / var(--sq-n)),
+        var(--sk-dot, 1px)
+    );
+}
+.fi-body:has(.fi-main.fi-width-7xl) {
+    --sq-max: 80rem;
+    --sq-most: 47;
+}
+@media (min-width: 34rem) {
+    .fi-body {
+        --sq-fit: 23;
+    }
+}
+@media (min-width: 48rem) {
+    .fi-body {
+        --sq-side: 1.5rem;
+    }
+}
+@media (min-width: 55rem) {
+    .fi-body {
+        --sq-fit: 35;
+    }
+}
+@media (min-width: 64rem) {
+    .fi-body {
+        --sq-side: 2rem;
+    }
+    .fi-body-has-navigation:not(.fi-body-has-top-navigation) {
+        --sq-out: 21.5rem;
+        --sq-fit: 23;
+    }
+}
+@media (min-width: 76.5rem) {
+    .fi-body {
+        --sq-fit: 47;
+    }
+    .fi-body-has-navigation:not(.fi-body-has-top-navigation) {
+        --sq-fit: 35;
+    }
+}
+@media (min-width: 97rem) {
+    .fi-body {
+        --sq-fit: 59;
+    }
+    .fi-body-has-navigation:not(.fi-body-has-top-navigation) {
+        --sq-fit: 47;
+    }
+}
+@media (min-width: 118rem) {
+    .fi-body {
+        --sq-fit: 71;
+    }
+    .fi-body-has-navigation:not(.fi-body-has-top-navigation) {
+        --sq-fit: 59;
+    }
+}
+@media (min-width: 138rem) {
+    .fi-body {
+        --sq-fit: 83;
+    }
+    .fi-body-has-navigation:not(.fi-body-has-top-navigation) {
+        --sq-fit: 71;
+    }
 }
 .fi-main::before {
-    --side: 1rem;
     content: '';
     display: block;
     position: sticky;
     z-index: -1;
     top: var(--topbar-height);
     height: 32rem;
-    margin: 0 calc(var(--side) * -1) -32rem;
-    padding-inline: var(--side);
+    margin: 0 calc(var(--sq-side) * -1) -32rem;
+    padding-inline: var(--sq-side);
     pointer-events: none;
     mask: linear-gradient(#000 12%, transparent);
     background:
-        linear-gradient(90deg, var(--sk-grid) 1px, transparent 0) 0 0 / var(--sq) var(--sq) round repeat content-box
-            border-box,
-        linear-gradient(var(--sk-grid) 1px, transparent 0) 0 0 / 100% var(--sq) border-box;
-}
-@media (min-width: 48rem) {
-    .fi-main::before {
-        --side: 1.5rem;
-    }
-}
-@media (min-width: 64rem) {
-    .fi-main::before {
-        --side: 2rem;
-    }
+        linear-gradient(90deg, var(--sk-grid) var(--sq-line), transparent 0) calc(var(--sq-line) * -1) 0 /
+            calc(100% / var(--sq-n)) var(--sq) content-box border-box,
+        linear-gradient(var(--sk-grid) var(--sq-line), transparent 0) 0 calc(var(--sq-line) * -1) / 100% var(--sq)
+            border-box;
 }
 .fi-main {
     min-height: 32rem;
@@ -131,6 +188,19 @@
         linear-gradient(var(--sk-grid) 1px, transparent 0) 0 -1px / 28px 28px,
         linear-gradient(90deg, var(--sk-grid) 1px, transparent 0) -1px 0 / 28px 28px;
     mask: linear-gradient(#000 10%, transparent);
+}
+
+/* The squares stay while the page scrolls, so they stop short of a card: a line right beside its border looks like a double one. */
+.fi-main
+    :is(.fi-section, .fi-ta-ctn, .fi-tabs, .fi-section-content, a.bg-white):not(
+        .fi-section:not(.fi-section-not-contained) *,
+        .fi-ta-ctn *,
+        .fi-modal *
+    ) {
+    --sk-card: var(--sk-card-flat), 0 0 0 6px var(--sk-page);
+}
+.fi-main :is(.fi-section, .fi-ta-ctn, .fi-tabs, .fi-section-content, a.bg-white) > * {
+    --sk-card: var(--sk-card-flat);
 }
 
 .fi-page-header-main-ctn {
@@ -153,6 +223,11 @@
 }
 .fi-page-content > .fi-sc {
     row-gap: var(--sq);
+}
+.fi-page:not(.fi-page-has-sub-navigation)
+    .fi-page-content
+    .fi-grid.fi-sc-has-gap:not(.fi-section *, .fi-modal *, .fi-ta *) {
+    gap: var(--sq) calc(100% / var(--sq-n));
 }
 .fi-page-content > .fi-sc > .fi-grid-col > .fi-sc-component > .fi-sc-tabs > .fi-tabs:not(.fi-contained, .fi-vertical) {
     height: 3rem;
@@ -241,14 +316,18 @@
 }
 
 .fi-wi-stats-overview .fi-section-content.fi-grid {
-    gap: 1px;
+    gap: 0;
     overflow: clip;
     border-radius: var(--sk-radius-card);
     background-color: var(--sk-surface);
     box-shadow: var(--sk-card);
 }
 .fi-wi-stats-overview .fi-wi-stats-overview-stat {
+    display: grid;
+    align-content: center;
     height: 100%;
+    min-height: round(up, 8.5rem, var(--sq));
+    --sk-stat-y: 1.25rem;
     padding: 1.25rem 1.5rem;
     background: none;
     border-radius: 0;
@@ -267,15 +346,6 @@
 }
 .fi-wi-stats-overview a.fi-wi-stats-overview-stat:hover {
     background-color: var(--sk-row-hover);
-}
-.fi-main a.bg-white.ring-1.shadow-sm:hover {
-    transform: translateY(-1px);
-    box-shadow:
-        0 0 0 1px oklch(0.5 0.15 var(--h-gray) / 0.22),
-        0 14px 30px -14px oklch(0.3 0.1 var(--h-gray) / 0.28);
-}
-.fi-main a.bg-white.ring-1.shadow-sm:hover svg {
-    color: var(--sk-accent);
 }
 
 .fi-tabs:not(.fi-contained) {

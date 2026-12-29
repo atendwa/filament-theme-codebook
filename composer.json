@@ -12,6 +12,10 @@
         "appearance"
     ],
     "homepage": "https://github.com/atendwa/filament-theme-codebook",
+    "support": {
+        "issues": "https://github.com/atendwa/filament-theme-codebook/issues",
+        "source": "https://github.com/atendwa/filament-theme-codebook"
+    },
     "license": "MIT",
     "authors": [
         {
